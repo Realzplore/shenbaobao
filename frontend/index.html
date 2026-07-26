@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>深保保 - AI保险助手</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="header">
+      <div class="header-content">
+        <div class="logo">
+          <span class="logo-icon">🛡️</span>
+          <div class="logo-text">
+            <h1>深保保</h1>
+            <span class="subtitle">AI保险助手 · 由 DeepSeek 驱动</span>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button id="newChatBtn" class="btn-icon" title="新对话">✏️</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="suggestions" id="suggestions">
+      <button class="suggestion-chip" data-query="重疾险和医疗险有什么区别？">
+        <span class="chip-icon">🤔</span> 重疾险 vs 医疗险？
+      </button>
+      <button class="suggestion-chip" data-query="30岁上班族应该如何配置保险？">
+        <span class="chip-icon">💼</span> 30岁上班族投保方案
+      </button>
+      <button class="suggestion-chip" data-query="车险理赔流程是怎样的？">
+        <span class="chip-icon">🚗</span> 车险理赔流程
+      </button>
+      <button class="suggestion-chip" data-query="给父母买什么保险好？">
+        <span class="chip-icon">👴</span> 父母保险推荐
+      </button>
+    </div>
+
+    <main class="chat-area" id="chatArea">
+      <div class="welcome" id="welcome">
+        <div class="welcome-icon">🛡️</div>
+        <h2>你好！我是深保保</h2>
+        <p>你的专属AI保险助手，由 DeepSeek 大模型驱动。</p>
+        <p class="welcome-hint">问我关于保险的任何问题，我会尽力为你解答 😊</p>
+      </div>
+      <div class="messages" id="messages"></div>
+    </main>
+
+    <footer class="input-area">
+      <div class="input-wrapper">
+        <textarea
+          id="userInput"
+          class="input-box"
+          placeholder="输入你的保险问题..."
+          rows="1"
+        ></textarea>
+        <button id="sendBtn" class="send-btn" disabled>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+          </svg>
+        </button>
+      </div>
+      <p class="disclaimer">AI生成内容仅供参考，不构成保险购买建议。具体条款以保险公司正式合同为准。</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
