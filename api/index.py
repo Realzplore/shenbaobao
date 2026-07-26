@@ -50,7 +50,7 @@ class ChatRequest(BaseModel):
 
 def get_client():
     return OpenAI(
-        api_key=os.environ.get("DEEPSEEK_API_KEY", ""),
+        api_key=os.environ.get("DEEPSEEK_KEY", "") or os.environ.get("DEEPSEEK_API_KEY", ""),
         base_url=os.environ.get("DEEPSEEK_BASE_URL", "https://api.deepseek.com"),
     )
 
